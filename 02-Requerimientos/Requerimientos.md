@@ -129,3 +129,11 @@ El margen de ganancia utilizado para determinar el precio de venta podrá variar
 RD-02 —
 Cada cliente con fiado posee una cuenta corriente: las ventas fiadas suman a su saldo adeudado y los pagos lo reducen, sin imputarse a una venta en particular.
 
+RD-03 —
+Los productos tienen un precio de compra y un precio de venta.
+
+RD-04 —
+El stock de un producto no puede ser negativo
+
+RD-05 —
+Cada venta debe descontar las unidades correspondientes del stock.
