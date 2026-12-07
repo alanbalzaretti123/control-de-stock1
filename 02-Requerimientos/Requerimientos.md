@@ -133,7 +133,4 @@ RD-03 —
 Los productos tienen un precio de compra y un precio de venta.
 
 RD-04 —
-El stock de un producto no puede ser negativo
-
-RD-05 —
 Cada venta debe descontar las unidades correspondientes del stock.
